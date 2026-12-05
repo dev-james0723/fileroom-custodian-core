@@ -1,0 +1,30 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "FileroomCustodianCore-1.1.0",
+  "documentNamespace": "https://github.com/dev-james0723/fileroom-custodian-core/spdx/1.1.0",
+  "creationInfo": {
+    "created": "2026-12-05T00:00:00Z",
+    "creators": ["Organization: dev-james0723"]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-FileroomCustodianCore",
+      "name": "FileroomCustodianCore",
+      "versionInfo": "1.1.0",
+      "downloadLocation": "https://github.com/dev-james0723/fileroom-custodian-core",
+      "filesAnalyzed": true,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2026 James Au"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-FileroomCustodianCore"
+    }
+  ]
+}
